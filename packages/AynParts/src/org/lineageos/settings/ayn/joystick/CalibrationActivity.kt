@@ -24,6 +24,10 @@ class CalibrationActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
 
+        viewModel.setMode(
+            CalibrationMode.fromValue(intent.getStringExtra(JoystickConstants.EXTRA_MODE))
+        )
+
         setContent {
             DynamicTheme { CalibrationScreen(viewModel = viewModel, onFinish = { finish() }) }
         }
