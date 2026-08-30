@@ -97,7 +97,20 @@
             android:title="@string/gamepad_joystick_calibration_title"
             android:summary="@string/gamepad_joystick_calibration_summary" >
             <intent android:targetPackage="org.lineageos.settings.ayn"
-                    android:targetClass="org.lineageos.settings.ayn.joystick.CalibrationActivity" />
+                    android:targetClass="org.lineageos.settings.ayn.joystick.CalibrationActivity">
+                <extra android:name="mode" android:value="joysticks" />
+            </intent>
+        </Preference>
+
+        <!-- Gamepad trigger calibration preference -->
+        <Preference
+            android:key="gamepad_trigger_calibration"
+            android:title="@string/gamepad_trigger_calibration_title"
+            android:summary="@string/gamepad_trigger_calibration_summary" >
+            <intent android:targetPackage="org.lineageos.settings.ayn"
+                    android:targetClass="org.lineageos.settings.ayn.joystick.CalibrationActivity">
+                <extra android:name="mode" android:value="triggers" />
+            </intent>
         </Preference>
     </PreferenceCategory>
 

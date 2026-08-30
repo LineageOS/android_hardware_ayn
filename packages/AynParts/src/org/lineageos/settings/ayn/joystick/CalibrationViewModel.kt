@@ -26,9 +26,18 @@ class CalibrationViewModel(application: Application) : AndroidViewModel(applicat
     private var samplingJob: Job? = null
     private var readyCheckJob: Job? = null
 
+    fun setMode(mode: CalibrationMode) {
+        _uiState.update { it.copy(mode = mode) }
+    }
+
     fun startCalibration() {
         engine = CalibrationEngine()
-        startPhase(CalibrationPhase.Center)
+        startPhase(
+            when (_uiState.value.mode) {
+                CalibrationMode.Joysticks -> CalibrationPhase.Center
+                CalibrationMode.Triggers -> CalibrationPhase.TriggerLeft
+            }
+        )
     }
 
     fun advancePhase() {
@@ -40,14 +49,23 @@ class CalibrationViewModel(application: Application) : AndroidViewModel(applicat
             CalibrationPhase.RangeLeft -> startPhase(CalibrationPhase.RangeRight)
             CalibrationPhase.RangeRight -> startPhase(CalibrationPhase.DeadzoneLeft)
             CalibrationPhase.DeadzoneLeft -> startPhase(CalibrationPhase.DeadzoneRight)
-            CalibrationPhase.DeadzoneRight -> {
-                stopJobs()
-                val result = engine.buildResult()
-                _uiState.update { it.copy(phase = CalibrationPhase.Test, calibrationData = result) }
-                startTestSampling()
-            }
+            CalibrationPhase.DeadzoneRight -> finishCalibration()
+            CalibrationPhase.TriggerLeft -> startPhase(CalibrationPhase.TriggerRight)
+            CalibrationPhase.TriggerRight -> finishCalibration()
             else -> {}
         }
+    }
+
+    private fun finishCalibration() {
+        stopJobs()
+        val base = CalibrationPersistence.current(getApplication())
+        val result =
+            when (_uiState.value.mode) {
+                CalibrationMode.Joysticks -> engine.buildJoystickResult(base)
+                CalibrationMode.Triggers -> engine.buildTriggerResult(base)
+            }
+        _uiState.update { it.copy(phase = CalibrationPhase.Test, calibrationData = result) }
+        startTestSampling()
     }
 
     fun acceptCalibration() {
@@ -58,7 +76,7 @@ class CalibrationViewModel(application: Application) : AndroidViewModel(applicat
     fun retryCalibration() {
         stopJobs()
         engine = CalibrationEngine()
-        _uiState.value = CalibrationUiState(phase = CalibrationPhase.Intro)
+        _uiState.value = CalibrationUiState(mode = _uiState.value.mode)
     }
 
     fun cancel() {
@@ -75,6 +93,8 @@ class CalibrationViewModel(application: Application) : AndroidViewModel(applicat
                 CalibrationPhase.RangeRight -> JoystickConstants.PHASE_RANGE_MIN_DURATION_MS
                 CalibrationPhase.DeadzoneLeft,
                 CalibrationPhase.DeadzoneRight -> JoystickConstants.PHASE_DEADZONE_MIN_DURATION_MS
+                CalibrationPhase.TriggerLeft,
+                CalibrationPhase.TriggerRight -> JoystickConstants.PHASE_RANGE_MIN_DURATION_MS
                 else -> 0L
             }
 
@@ -99,6 +119,8 @@ class CalibrationViewModel(application: Application) : AndroidViewModel(applicat
                             CalibrationPhase.RangeRight -> engine.isRangeRightReady()
                             CalibrationPhase.DeadzoneLeft -> engine.isDeadzoneLeftReady()
                             CalibrationPhase.DeadzoneRight -> engine.isDeadzoneRightReady()
+                            CalibrationPhase.TriggerLeft -> engine.isTriggerLeftReady()
+                            CalibrationPhase.TriggerRight -> engine.isTriggerRightReady()
                             else -> false
                         }
                     if (ready) {
@@ -121,6 +143,8 @@ class CalibrationViewModel(application: Application) : AndroidViewModel(applicat
                         CalibrationPhase.RangeRight -> engine.addRangeRightSample(sample)
                         CalibrationPhase.DeadzoneLeft -> engine.addDeadzoneLeftSample(sample)
                         CalibrationPhase.DeadzoneRight -> engine.addDeadzoneRightSample(sample)
+                        CalibrationPhase.TriggerLeft -> engine.addTriggerLeftSample(sample)
+                        CalibrationPhase.TriggerRight -> engine.addTriggerRightSample(sample)
                         else -> {}
                     }
                 }
@@ -139,10 +163,16 @@ class CalibrationViewModel(application: Application) : AndroidViewModel(applicat
                             mappedLeftY = JoystickMapping.mapAxis(sample.leftY, data.leftY),
                             mappedRightX = JoystickMapping.mapAxis(sample.rightX, data.rightX),
                             mappedRightY = JoystickMapping.mapAxis(sample.rightY, data.rightY),
+                            mappedLeftTrigger =
+                                JoystickMapping.mapTrigger(sample.leftTrigger, data.leftTrigger),
+                            mappedRightTrigger =
+                                JoystickMapping.mapTrigger(sample.rightTrigger, data.rightTrigger),
                             rawLeftX = JoystickMapping.normalizeAxis(sample.leftX),
                             rawLeftY = JoystickMapping.normalizeAxis(sample.leftY),
                             rawRightX = JoystickMapping.normalizeAxis(sample.rightX),
                             rawRightY = JoystickMapping.normalizeAxis(sample.rightY),
+                            rawLeftTrigger = JoystickMapping.normalizeTrigger(sample.leftTrigger),
+                            rawRightTrigger = JoystickMapping.normalizeTrigger(sample.rightTrigger),
                         )
                     }
                 }

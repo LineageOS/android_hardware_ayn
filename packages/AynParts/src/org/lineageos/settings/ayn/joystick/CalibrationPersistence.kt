@@ -23,6 +23,13 @@ object CalibrationPersistence {
         return CalibrationData.fromSysfsString(str)
     }
 
+    fun current(context: Context): CalibrationData =
+        load(context)
+            ?: NodeUtils.read(JoystickConstants.SYSFS_CALIBRATION_PATH)?.let {
+                CalibrationData.fromSysfsString(it)
+            }
+            ?: CalibrationData.DEFAULT
+
     fun restoreOnBoot(context: Context) {
         val prefs = PreferenceManager.getDefaultSharedPreferences(context)
         val calStr = prefs.getString(JoystickConstants.PREF_KEY_CALIBRATION, null)

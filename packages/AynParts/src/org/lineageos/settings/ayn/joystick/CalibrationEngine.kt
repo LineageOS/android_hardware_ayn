@@ -23,6 +23,11 @@ class CalibrationEngine {
     private var minRy = Int.MAX_VALUE
     private var maxRy = Int.MIN_VALUE
 
+    private var minLt = Int.MAX_VALUE
+    private var maxLt = Int.MIN_VALUE
+    private var minRt = Int.MAX_VALUE
+    private var maxRt = Int.MIN_VALUE
+
     // Only resting samples are kept here, movement is filtered out.
     private val dzRestLx = mutableListOf<Int>()
     private val dzRestLy = mutableListOf<Int>()
@@ -141,7 +146,32 @@ class CalibrationEngine {
             isStable(dzRestRy.takeLast(STABLE_WINDOW))
     }
 
-    fun buildResult(): CalibrationData {
+    fun addTriggerLeftSample(sample: JoystickSample) {
+        minLt = minOf(minLt, sample.leftTrigger)
+        maxLt = maxOf(maxLt, sample.leftTrigger)
+    }
+
+    fun isTriggerLeftReady(): Boolean {
+        return (maxLt - minLt) >= TRIGGER_MIN_SPAN
+    }
+
+    fun addTriggerRightSample(sample: JoystickSample) {
+        minRt = minOf(minRt, sample.rightTrigger)
+        maxRt = maxOf(maxRt, sample.rightTrigger)
+    }
+
+    fun isTriggerRightReady(): Boolean {
+        return (maxRt - minRt) >= TRIGGER_MIN_SPAN
+    }
+
+    fun buildTriggerResult(base: CalibrationData): CalibrationData {
+        return base.copy(
+            leftTrigger = TriggerCalibration(min = minLt, max = maxLt - TRIGGER_RELEASE_MARGIN),
+            rightTrigger = TriggerCalibration(min = minRt, max = maxRt - TRIGGER_RELEASE_MARGIN),
+        )
+    }
+
+    fun buildJoystickResult(base: CalibrationData): CalibrationData {
         // The "real" center is where the stick rests after being deflected, not
         // the cold-start position. Average all resting samples across every
         // settle event to get a representative value.
@@ -150,7 +180,7 @@ class CalibrationEngine {
         val trueCenterRx = dzRestRx.average().roundToInt()
         val trueCenterRy = dzRestRy.average().roundToInt()
 
-        return CalibrationData(
+        return base.copy(
             leftX =
                 AxisCalibration(
                     center = trueCenterLx,
@@ -201,5 +231,7 @@ class CalibrationEngine {
         const val STABLE_WINDOW = 60 // ~1 s at 60 Hz
         const val MOVEMENT_THRESHOLD = 300 // far enough from center to count as "not resting"
         const val MIN_SETTLE_EVENTS = 3
+        const val TRIGGER_MIN_SPAN = 500
+        const val TRIGGER_RELEASE_MARGIN = 30
     }
 }

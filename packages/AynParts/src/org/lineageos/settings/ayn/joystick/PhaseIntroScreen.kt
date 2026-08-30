@@ -24,20 +24,32 @@ import androidx.compose.ui.unit.dp
 import org.lineageos.settings.ayn.R
 
 @Composable
-fun PhaseIntroScreen(onStart: () -> Unit, onCancel: () -> Unit) {
+fun PhaseIntroScreen(mode: CalibrationMode, onStart: () -> Unit, onCancel: () -> Unit) {
     Column(
         modifier = Modifier.fillMaxSize().padding(32.dp),
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Text(
-            text = stringResource(R.string.calibration_title),
+            text =
+                stringResource(
+                    when (mode) {
+                        CalibrationMode.Joysticks -> R.string.calibration_title
+                        CalibrationMode.Triggers -> R.string.calibration_trigger_title
+                    }
+                ),
             style = MaterialTheme.typography.headlineLarge,
             color = MaterialTheme.colorScheme.onSurface,
         )
         Spacer(modifier = Modifier.height(16.dp))
         Text(
-            text = stringResource(R.string.calibration_intro_description),
+            text =
+                stringResource(
+                    when (mode) {
+                        CalibrationMode.Joysticks -> R.string.calibration_intro_description
+                        CalibrationMode.Triggers -> R.string.calibration_trigger_intro_description
+                    }
+                ),
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center,
