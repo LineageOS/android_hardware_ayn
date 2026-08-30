@@ -10,6 +10,7 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import com.android.settingslib.widget.SettingsBasePreferenceFragment
 import org.lineageos.internal.util.ControllerUtils
+import org.lineageos.settings.ayn.joystick.JoystickUtils
 import org.lineageos.settings.ayn.utils.LightUtils
 
 class AynSettingsFragment :
@@ -27,6 +28,12 @@ class AynSettingsFragment :
             true
         }
 
+        if (!JoystickUtils.hasAnalogTriggers) {
+            findPreference<Preference>(KEY_GAMEPAD_TRIGGER_CALIBRATION)?.let {
+                it.parent?.removePreference(it)
+            }
+        }
+
         if (!LightUtils.supportsRGB) {
             findPreference<PreferenceCategory>(KEY_GAMEPAD_LIGHTS_CATEGORY)?.let {
                 preferenceScreen.removePreference(it)
@@ -41,6 +48,7 @@ class AynSettingsFragment :
     companion object {
         private const val KEY_GAMEPAD_REMAPPING = "gamepad_remapping"
         private const val KEY_GAMEPAD_LIGHTS_CATEGORY = "gamepad_lights_category"
+        private const val KEY_GAMEPAD_TRIGGER_CALIBRATION = "gamepad_trigger_calibration"
 
         // :045e:028e:uniqueId:moorechip
         private const val CONTROLLER_DESCRIPTOR = "90dfbbe0bbbab74642c53cae4ae0aa640d40ec21"

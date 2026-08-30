@@ -20,13 +20,19 @@ fun CalibrationScreen(viewModel: CalibrationViewModel, onFinish: () -> Unit) {
     Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         when (val phase = state.phase) {
             CalibrationPhase.Intro ->
-                PhaseIntroScreen(onStart = { viewModel.startCalibration() }, onCancel = onFinish)
+                PhaseIntroScreen(
+                    mode = state.mode,
+                    onStart = { viewModel.startCalibration() },
+                    onCancel = onFinish,
+                )
 
             CalibrationPhase.Center,
             CalibrationPhase.RangeLeft,
             CalibrationPhase.RangeRight,
             CalibrationPhase.DeadzoneLeft,
-            CalibrationPhase.DeadzoneRight ->
+            CalibrationPhase.DeadzoneRight,
+            CalibrationPhase.TriggerLeft,
+            CalibrationPhase.TriggerRight ->
                 CalibrationPhaseScreen(
                     phase = phase,
                     state = state,
