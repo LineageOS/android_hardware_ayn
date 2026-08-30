@@ -8,6 +8,9 @@ package org.lineageos.settings.ayn.joystick
 object JoystickConstants {
     const val SYSFS_RAW_PATH = "/sys/class/moorechip-joystick/joystick/raw"
     const val SYSFS_CALIBRATION_PATH = "/sys/class/moorechip-joystick/joystick/calibration"
+    const val SYSFS_TRIGGERS_TYPE_PATH = "/sys/class/moorechip-joystick/joystick/triggers_type"
+
+    const val EXTRA_MODE = "mode"
 
     // Raw node: keys(hex):lx:ly:rx:ry:hat2y:hat2x
     // Sticks are signed ints around 0; hat2y/hat2x are the triggers.
@@ -18,7 +21,7 @@ object JoystickConstants {
     const val DEFAULT_STICK_MIN = -1350
     const val DEFAULT_STICK_MAX = 1350
     const val DEFAULT_HAT_MIN = 0
-    const val DEFAULT_HAT_MAX = 1550
+    const val DEFAULT_HAT_MAX = 1900
 
     // How long each step waits before even checking readiness
     const val PHASE_CENTER_MIN_DURATION_MS = 2000L

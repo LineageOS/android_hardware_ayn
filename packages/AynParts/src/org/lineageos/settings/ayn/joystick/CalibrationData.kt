@@ -7,11 +7,15 @@ package org.lineageos.settings.ayn.joystick
 
 data class AxisCalibration(val center: Int, val min: Int, val max: Int, val deadzone: Int)
 
+data class TriggerCalibration(val min: Int, val max: Int)
+
 data class CalibrationData(
     val leftX: AxisCalibration,
     val leftY: AxisCalibration,
     val rightX: AxisCalibration,
     val rightY: AxisCalibration,
+    val leftTrigger: TriggerCalibration,
+    val rightTrigger: TriggerCalibration,
 ) {
     /** Serializes to the kernel's 20-field sysfs format. */
     fun toSysfsString(): String =
@@ -32,15 +36,38 @@ data class CalibrationData(
                 rightY.max,
                 rightY.center,
                 rightY.deadzone,
-                JoystickConstants.DEFAULT_HAT_MIN,
-                JoystickConstants.DEFAULT_HAT_MAX,
-                JoystickConstants.DEFAULT_HAT_MIN,
-                JoystickConstants.DEFAULT_HAT_MAX,
+                leftTrigger.min,
+                leftTrigger.max,
+                rightTrigger.min,
+                rightTrigger.max,
             )
             .joinToString(":")
 
     companion object {
         private const val EXPECTED_VALUES = 20
+
+        private val DEFAULT_AXIS =
+            AxisCalibration(
+                center = 0,
+                min = JoystickConstants.DEFAULT_STICK_MIN,
+                max = JoystickConstants.DEFAULT_STICK_MAX,
+                deadzone = JoystickConstants.MIN_DEADZONE,
+            )
+        private val DEFAULT_TRIGGER =
+            TriggerCalibration(
+                min = JoystickConstants.DEFAULT_HAT_MIN,
+                max = JoystickConstants.DEFAULT_HAT_MAX,
+            )
+
+        val DEFAULT =
+            CalibrationData(
+                leftX = DEFAULT_AXIS,
+                leftY = DEFAULT_AXIS,
+                rightX = DEFAULT_AXIS,
+                rightY = DEFAULT_AXIS,
+                leftTrigger = DEFAULT_TRIGGER,
+                rightTrigger = DEFAULT_TRIGGER,
+            )
 
         /** Parses the kernel's 20-field sysfs format. Returns null on bad input. */
         fun fromSysfsString(s: String): CalibrationData? {
@@ -78,6 +105,8 @@ data class CalibrationData(
                         center = ints[14],
                         deadzone = ints[15],
                     ),
+                leftTrigger = TriggerCalibration(min = ints[16], max = ints[17]),
+                rightTrigger = TriggerCalibration(min = ints[18], max = ints[19]),
             )
         }
     }

@@ -25,6 +25,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import org.lineageos.settings.ayn.R
 import org.lineageos.settings.ayn.joystick.components.StickVisualizer
+import org.lineageos.settings.ayn.joystick.components.TriggerBar
 
 @Composable
 fun TestScreen(state: CalibrationUiState, onAccept: () -> Unit, onRetry: () -> Unit) {
@@ -39,13 +40,15 @@ fun TestScreen(state: CalibrationUiState, onAccept: () -> Unit, onRetry: () -> U
                 style = MaterialTheme.typography.headlineMedium,
                 color = MaterialTheme.colorScheme.onSurface,
             )
-            Spacer(modifier = Modifier.height(8.dp))
-            Text(
-                text = stringResource(R.string.calibration_test_desc),
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                textAlign = TextAlign.Center,
-            )
+            if (state.mode == CalibrationMode.Joysticks) {
+                Spacer(modifier = Modifier.height(8.dp))
+                Text(
+                    text = stringResource(R.string.calibration_test_desc),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                )
+            }
             Spacer(modifier = Modifier.height(16.dp))
 
             // Before (raw)
@@ -59,8 +62,16 @@ fun TestScreen(state: CalibrationUiState, onAccept: () -> Unit, onRetry: () -> U
                 horizontalArrangement = Arrangement.spacedBy(24.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                StickVisualizer(x = state.rawLeftX, y = state.rawLeftY, label = "L")
-                StickVisualizer(x = state.rawRightX, y = state.rawRightY, label = "R")
+                when (state.mode) {
+                    CalibrationMode.Joysticks -> {
+                        StickVisualizer(x = state.rawLeftX, y = state.rawLeftY, label = "L")
+                        StickVisualizer(x = state.rawRightX, y = state.rawRightY, label = "R")
+                    }
+                    CalibrationMode.Triggers -> {
+                        TriggerBar(value = state.rawLeftTrigger, label = "LT")
+                        TriggerBar(value = state.rawRightTrigger, label = "RT")
+                    }
+                }
             }
 
             Spacer(modifier = Modifier.height(16.dp))
@@ -76,8 +87,16 @@ fun TestScreen(state: CalibrationUiState, onAccept: () -> Unit, onRetry: () -> U
                 horizontalArrangement = Arrangement.spacedBy(24.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                StickVisualizer(x = state.mappedLeftX, y = state.mappedLeftY, label = "L")
-                StickVisualizer(x = state.mappedRightX, y = state.mappedRightY, label = "R")
+                when (state.mode) {
+                    CalibrationMode.Joysticks -> {
+                        StickVisualizer(x = state.mappedLeftX, y = state.mappedLeftY, label = "L")
+                        StickVisualizer(x = state.mappedRightX, y = state.mappedRightY, label = "R")
+                    }
+                    CalibrationMode.Triggers -> {
+                        TriggerBar(value = state.mappedLeftTrigger, label = "LT")
+                        TriggerBar(value = state.mappedRightTrigger, label = "RT")
+                    }
+                }
             }
         }
 
