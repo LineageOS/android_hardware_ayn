@@ -1,0 +1,2 @@
+allow postinstall vendor_sysfs_disp_boot_param:file r_file_perms;
+allow postinstall { vendor_xbl_block_device vendor_custom_ab_block_device }:blk_file rw_file_perms;
