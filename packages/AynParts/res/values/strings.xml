@@ -129,4 +129,7 @@
 
     <!-- Built-in controller -->
     <string name="builtin_controller">Built-in controller</string>
+
+    <!-- Force Landscape -->
+    <string name="force_landscape_tile_title">Force landscape</string>
 </resources>

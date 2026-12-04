@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+
+    <!-- Console body (20x16) with cutouts: screen, left stick, D-pad, ABXY, right stick -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="
+            M5,4 H19 A3,3 0 0 1 22,7 V17 A3,3 0 0 1 19,20
+            H5 A3,3 0 0 1 2,17 V7 A3,3 0 0 1 5,4 Z
+
+            M6.5,6 H17.5 V18 H6.5 Z
+
+            M3.15,9 A1.1,1.1 0 1 0 5.35,9 A1.1,1.1 0 1 0 3.15,9 Z
+
+            M3.85,13.8 H4.65 V14.6 H5.45 V15.4 H4.65 V16.2 H3.85 V15.4 H3.05 V14.6 H3.85 Z
+
+            M19.3,8 A0.45,0.45 0 1 0 20.2,8 A0.45,0.45 0 1 0 19.3,8 Z
+            M19.3,10 A0.45,0.45 0 1 0 20.2,10 A0.45,0.45 0 1 0 19.3,10 Z
+            M18.3,9 A0.45,0.45 0 1 0 19.2,9 A0.45,0.45 0 1 0 18.3,9 Z
+            M20.3,9 A0.45,0.45 0 1 0 21.2,9 A0.45,0.45 0 1 0 20.3,9 Z
+
+            M18.65,15 A1.1,1.1 0 1 0 20.85,15 A1.1,1.1 0 1 0 18.65,15 Z" />
+
+    <!-- Padlock body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="
+            M10.8,11.8 H13.2 C13.42,11.8 13.6,11.98 13.6,12.2
+            V14 C13.6,14.22 13.42,14.4 13.2,14.4
+            H10.8 C10.58,14.4 10.4,14.22 10.4,14
+            V12.2 C10.4,11.98 10.58,11.8 10.8,11.8 Z" />
+
+    <!-- Padlock shackle -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="0.9"
+        android:pathData="M11.2,11.8 V10.9 A0.8,0.8 0 0 1 12.8,10.9 V11.8" />
+
+    <!-- Rotation arcs -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="0.9"
+        android:pathData="M8.43,13.3 A3.8,3.8 0 0 1 10.7,8.43" />
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="0.9"
+        android:pathData="M15.57,10.7 A3.8,3.8 0 0 1 13.3,15.57" />
+
+    <!-- Rotation arrowheads -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11.92,7.99 L11.08,9.46 L10.32,7.4 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12.08,16.01 L12.92,14.54 L13.68,16.6 Z" />
+
+</vector>
