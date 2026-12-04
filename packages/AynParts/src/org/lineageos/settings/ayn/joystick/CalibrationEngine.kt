@@ -33,6 +33,9 @@ class CalibrationEngine {
     private var rightWasMoving = false
     private var rightSettleCount = 0
 
+    private var leftTrigger = TriggerCalibration.EMPTY
+    private var rightTrigger = TriggerCalibration.EMPTY
+
     // Rough centers from the initial resting step, used to judge range coverage.
     private var cLx = 0
     private var cLy = 0
@@ -141,6 +144,18 @@ class CalibrationEngine {
             isStable(dzRestRy.takeLast(STABLE_WINDOW))
     }
 
+    fun addTriggerLeftSample(sample: JoystickSample) {
+        leftTrigger = leftTrigger.including(sample.leftTrigger)
+    }
+
+    fun isTriggerLeftReady(): Boolean = leftTrigger.spans(JoystickConstants.TRIGGER_MIN_RANGE)
+
+    fun addTriggerRightSample(sample: JoystickSample) {
+        rightTrigger = rightTrigger.including(sample.rightTrigger)
+    }
+
+    fun isTriggerRightReady(): Boolean = rightTrigger.spans(JoystickConstants.TRIGGER_MIN_RANGE)
+
     fun buildResult(): CalibrationData {
         // The "real" center is where the stick rests after being deflected, not
         // the cold-start position. Average all resting samples across every
@@ -179,6 +194,8 @@ class CalibrationEngine {
                     max = maxRy,
                     deadzone = computeDeadzone(dzRestRy, trueCenterRy),
                 ),
+            leftTrigger = leftTrigger,
+            rightTrigger = rightTrigger,
         )
     }
 

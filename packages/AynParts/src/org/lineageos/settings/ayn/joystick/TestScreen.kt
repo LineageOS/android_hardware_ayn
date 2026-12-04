@@ -25,6 +25,15 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import org.lineageos.settings.ayn.R
 import org.lineageos.settings.ayn.joystick.components.StickVisualizer
+import org.lineageos.settings.ayn.joystick.components.TriggerBar
+
+@Composable
+private fun TriggerPair(left: Float, right: Float) {
+    Row(horizontalArrangement = Arrangement.spacedBy(32.dp)) {
+        TriggerReadout(label = "LT", value = left)
+        TriggerReadout(label = "RT", value = right)
+    }
+}
 
 @Composable
 fun TestScreen(state: CalibrationUiState, onAccept: () -> Unit, onRetry: () -> Unit) {
@@ -62,6 +71,8 @@ fun TestScreen(state: CalibrationUiState, onAccept: () -> Unit, onRetry: () -> U
                 StickVisualizer(x = state.rawLeftX, y = state.rawLeftY, label = "L")
                 StickVisualizer(x = state.rawRightX, y = state.rawRightY, label = "R")
             }
+            Spacer(modifier = Modifier.height(12.dp))
+            TriggerPair(left = state.rawLeftTrigger, right = state.rawRightTrigger)
 
             Spacer(modifier = Modifier.height(16.dp))
 
@@ -79,6 +90,8 @@ fun TestScreen(state: CalibrationUiState, onAccept: () -> Unit, onRetry: () -> U
                 StickVisualizer(x = state.mappedLeftX, y = state.mappedLeftY, label = "L")
                 StickVisualizer(x = state.mappedRightX, y = state.mappedRightY, label = "R")
             }
+            Spacer(modifier = Modifier.height(12.dp))
+            TriggerPair(left = state.mappedLeftTrigger, right = state.mappedRightTrigger)
         }
 
         Row(
