@@ -31,8 +31,14 @@ object JoystickMapping {
         return (-raw.toFloat() / JoystickConstants.DEFAULT_STICK_MAX).coerceIn(-1f, 1f)
     }
 
-    fun normalizeTrigger(raw: Int): Float {
-        val range = JoystickConstants.DEFAULT_HAT_MAX - JoystickConstants.DEFAULT_HAT_MIN
-        return ((raw - JoystickConstants.DEFAULT_HAT_MIN).toFloat() / range).coerceIn(0f, 1f)
+    /** Trigger values are active-low: min (pressed) maps to 1, max (released) to 0. */
+    fun mapTrigger(raw: Int, cal: TriggerCalibration): Float {
+        val range = (cal.max - cal.min).coerceAtLeast(1)
+        return ((cal.max - raw).toFloat() / range).coerceIn(0f, 1f)
     }
+
+    private val DEFAULT_TRIGGER =
+        TriggerCalibration(JoystickConstants.DEFAULT_HAT_MIN, JoystickConstants.DEFAULT_HAT_MAX)
+
+    fun normalizeTrigger(raw: Int): Float = mapTrigger(raw, DEFAULT_TRIGGER)
 }

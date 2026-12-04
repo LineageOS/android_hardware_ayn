@@ -24,6 +24,9 @@ object JoystickConstants {
     const val PHASE_CENTER_MIN_DURATION_MS = 2000L
     const val PHASE_RANGE_MIN_DURATION_MS = 3000L
     const val PHASE_DEADZONE_MIN_DURATION_MS = 2000L
+    const val PHASE_TRIGGER_MIN_DURATION_MS = 2000L
+
+    const val TRIGGER_MIN_RANGE = 600 // min raw travel (max - min) per trigger
 
     const val CENTER_MAX_VARIANCE = 100
     const val RANGE_MIN_DIRECTIONAL = 600 // per direction from center
@@ -34,7 +37,7 @@ object JoystickConstants {
 
     // Sysfs format (20 fields):
     // Per stick axis: min:max:center:deadzone (x4)
-    // Then hats: min:max:min:max
+    // Then triggers: left min:max, right min:max
 
     const val PREF_KEY_CALIBRATION = "joystick_calibration"
 }

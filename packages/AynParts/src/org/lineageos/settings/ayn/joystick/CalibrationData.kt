@@ -7,11 +7,26 @@ package org.lineageos.settings.ayn.joystick
 
 data class AxisCalibration(val center: Int, val min: Int, val max: Int, val deadzone: Int)
 
+data class TriggerCalibration(val min: Int, val max: Int) {
+    /** Returns the range widened to include [value]. */
+    fun including(value: Int) = TriggerCalibration(minOf(min, value), maxOf(max, value))
+
+    /** Whether the range is at least [minRange] wide. [EMPTY] never is. */
+    fun spans(minRange: Int): Boolean = max >= min && max - min >= minRange
+
+    companion object {
+        /** A range with no samples yet. */
+        val EMPTY = TriggerCalibration(Int.MAX_VALUE, Int.MIN_VALUE)
+    }
+}
+
 data class CalibrationData(
     val leftX: AxisCalibration,
     val leftY: AxisCalibration,
     val rightX: AxisCalibration,
     val rightY: AxisCalibration,
+    val leftTrigger: TriggerCalibration,
+    val rightTrigger: TriggerCalibration,
 ) {
     /** Serializes to the kernel's 20-field sysfs format. */
     fun toSysfsString(): String =
@@ -32,10 +47,10 @@ data class CalibrationData(
                 rightY.max,
                 rightY.center,
                 rightY.deadzone,
-                JoystickConstants.DEFAULT_HAT_MIN,
-                JoystickConstants.DEFAULT_HAT_MAX,
-                JoystickConstants.DEFAULT_HAT_MIN,
-                JoystickConstants.DEFAULT_HAT_MAX,
+                leftTrigger.min,
+                leftTrigger.max,
+                rightTrigger.min,
+                rightTrigger.max,
             )
             .joinToString(":")
 
@@ -78,6 +93,8 @@ data class CalibrationData(
                         center = ints[14],
                         deadzone = ints[15],
                     ),
+                leftTrigger = TriggerCalibration(min = ints[16], max = ints[17]),
+                rightTrigger = TriggerCalibration(min = ints[18], max = ints[19]),
             )
         }
     }
