@@ -8,6 +8,7 @@
           package="org.lineageos.settings.ayn">
 
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
 
     <application
         android:icon="@mipmap/ic_launcher"
@@ -82,5 +83,20 @@
             android:name=".lights.RGBLightingSettingsActivity"
             android:label="@string/gamepad_lights_rgb_lighting_title"
             android:exported="false" />
+
+        <!-- ForceLandscapeTileService -->
+        <service
+            android:name=".tiles.ForceLandscapeTileService"
+            android:label="@string/force_landscape_tile_title"
+            android:icon="@drawable/ic_force_landscape"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
     </application>
 </manifest>
