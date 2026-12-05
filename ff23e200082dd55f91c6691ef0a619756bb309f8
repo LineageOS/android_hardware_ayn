@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9c00220_f39d5461",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29242
+      },
+      "writtenOn": "2026-12-05T11:51:24Z",
+      "side": 1,
+      "message": "Would much rather something like this go in fwb. Prefer to avoid non-SystemUI qstiles.",
+      "revId": "ff23e200082dd55f91c6691ef0a619756bb309f8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
