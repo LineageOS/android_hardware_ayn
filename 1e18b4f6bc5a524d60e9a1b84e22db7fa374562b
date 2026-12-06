@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e8bf9b6_259976e9",
+        "filename": "sepolicy/qti/vendor/genfs_contexts",
+        "patchSetId": 16
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-06T15:18:12Z",
+      "side": 1,
+      "message": "hardware/ayn/sepolicy/qti/vendor/genfs_contexts:22:ERROR \u0027duplicate entry for genfs entry (sysfs, /devices/platform/soc/1c08000.qcom,pcie/wakeup)\u0027 at token \u0027genfscon\u0027 on line 79755:\ngenfscon sysfs /devices/platform/soc/1c08000.qcom,pcie/wakeup u:object_r:sysfs_wakeup:s0\ngenfscon sysfs /devices/platform/soc/888000.qcom,qup_uart/wakeup u:object_r:sysfs_wakeup:s0",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 22,
+        "endChar": 91
+      },
+      "revId": "1e18b4f6bc5a524d60e9a1b84e22db7fa374562b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
