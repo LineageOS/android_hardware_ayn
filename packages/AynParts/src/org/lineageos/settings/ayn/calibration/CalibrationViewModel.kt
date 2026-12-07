@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
@@ -17,7 +17,7 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 class CalibrationViewModel(application: Application) : AndroidViewModel(application) {
-    private val sampler = JoystickSampler()
+    private val sampler = CalibrationSampler()
     private var engine = CalibrationEngine()
 
     private val _uiState = MutableStateFlow(CalibrationUiState())
@@ -88,13 +88,14 @@ class CalibrationViewModel(application: Application) : AndroidViewModel(applicat
 
         val minDuration =
             when (phase) {
-                CalibrationPhase.Center -> JoystickConstants.PHASE_CENTER_MIN_DURATION_MS
+                CalibrationPhase.Center -> CalibrationConstants.PHASE_CENTER_MIN_DURATION_MS
                 CalibrationPhase.RangeLeft,
-                CalibrationPhase.RangeRight -> JoystickConstants.PHASE_RANGE_MIN_DURATION_MS
+                CalibrationPhase.RangeRight -> CalibrationConstants.PHASE_RANGE_MIN_DURATION_MS
                 CalibrationPhase.DeadzoneLeft,
-                CalibrationPhase.DeadzoneRight -> JoystickConstants.PHASE_DEADZONE_MIN_DURATION_MS
+                CalibrationPhase.DeadzoneRight ->
+                    CalibrationConstants.PHASE_DEADZONE_MIN_DURATION_MS
                 CalibrationPhase.TriggerLeft,
-                CalibrationPhase.TriggerRight -> JoystickConstants.PHASE_RANGE_MIN_DURATION_MS
+                CalibrationPhase.TriggerRight -> CalibrationConstants.PHASE_RANGE_MIN_DURATION_MS
                 else -> 0L
             }
 
@@ -159,20 +160,25 @@ class CalibrationViewModel(application: Application) : AndroidViewModel(applicat
                     _uiState.update {
                         it.copy(
                             currentSample = sample,
-                            mappedLeftX = JoystickMapping.mapAxis(sample.leftX, data.leftX),
-                            mappedLeftY = JoystickMapping.mapAxis(sample.leftY, data.leftY),
-                            mappedRightX = JoystickMapping.mapAxis(sample.rightX, data.rightX),
-                            mappedRightY = JoystickMapping.mapAxis(sample.rightY, data.rightY),
+                            mappedLeftX = CalibrationMapping.mapAxis(sample.leftX, data.leftX),
+                            mappedLeftY = CalibrationMapping.mapAxis(sample.leftY, data.leftY),
+                            mappedRightX = CalibrationMapping.mapAxis(sample.rightX, data.rightX),
+                            mappedRightY = CalibrationMapping.mapAxis(sample.rightY, data.rightY),
                             mappedLeftTrigger =
-                                JoystickMapping.mapTrigger(sample.leftTrigger, data.leftTrigger),
+                                CalibrationMapping.mapTrigger(sample.leftTrigger, data.leftTrigger),
                             mappedRightTrigger =
-                                JoystickMapping.mapTrigger(sample.rightTrigger, data.rightTrigger),
-                            rawLeftX = JoystickMapping.normalizeAxis(sample.leftX),
-                            rawLeftY = JoystickMapping.normalizeAxis(sample.leftY),
-                            rawRightX = JoystickMapping.normalizeAxis(sample.rightX),
-                            rawRightY = JoystickMapping.normalizeAxis(sample.rightY),
-                            rawLeftTrigger = JoystickMapping.normalizeTrigger(sample.leftTrigger),
-                            rawRightTrigger = JoystickMapping.normalizeTrigger(sample.rightTrigger),
+                                CalibrationMapping.mapTrigger(
+                                    sample.rightTrigger,
+                                    data.rightTrigger,
+                                ),
+                            rawLeftX = CalibrationMapping.normalizeAxis(sample.leftX),
+                            rawLeftY = CalibrationMapping.normalizeAxis(sample.leftY),
+                            rawRightX = CalibrationMapping.normalizeAxis(sample.rightX),
+                            rawRightY = CalibrationMapping.normalizeAxis(sample.rightY),
+                            rawLeftTrigger =
+                                CalibrationMapping.normalizeTrigger(sample.leftTrigger),
+                            rawRightTrigger =
+                                CalibrationMapping.normalizeTrigger(sample.rightTrigger),
                         )
                     }
                 }

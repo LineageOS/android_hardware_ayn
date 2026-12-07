@@ -10,7 +10,7 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import com.android.settingslib.widget.SettingsBasePreferenceFragment
 import org.lineageos.internal.util.ControllerUtils
-import org.lineageos.settings.ayn.joystick.JoystickUtils
+import org.lineageos.settings.ayn.utils.CalibrationUtils
 import org.lineageos.settings.ayn.utils.LightUtils
 
 class AynSettingsFragment :
@@ -28,7 +28,7 @@ class AynSettingsFragment :
             true
         }
 
-        if (!JoystickUtils.hasAnalogTriggers) {
+        if (!CalibrationUtils.hasAnalogTriggers) {
             findPreference<Preference>(KEY_GAMEPAD_TRIGGER_CALIBRATION)?.let {
                 it.parent?.removePreference(it)
             }

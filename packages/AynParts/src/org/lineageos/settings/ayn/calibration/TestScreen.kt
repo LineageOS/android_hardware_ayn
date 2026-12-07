@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -24,8 +24,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import org.lineageos.settings.ayn.R
-import org.lineageos.settings.ayn.joystick.components.StickVisualizer
-import org.lineageos.settings.ayn.joystick.components.TriggerBar
+import org.lineageos.settings.ayn.calibration.components.StickVisualizer
+import org.lineageos.settings.ayn.calibration.components.TriggerBar
 
 @Composable
 fun TestScreen(state: CalibrationUiState, onAccept: () -> Unit, onRetry: () -> Unit) {

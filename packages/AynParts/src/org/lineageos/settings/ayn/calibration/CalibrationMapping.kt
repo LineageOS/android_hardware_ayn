@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
-object JoystickMapping {
+object CalibrationMapping {
     /**
      * Applies calibration to a raw axis value, returning -1.0..1.0. Anything inside the deadzone
      * snaps to 0; outside it ramps linearly. Hardware axes run opposite to screen, so the value is
@@ -33,11 +33,11 @@ object JoystickMapping {
 
     /** Quick normalization using kernel defaults, for the live visualizer. */
     fun normalizeAxis(raw: Int): Float {
-        return (-raw.toFloat() / JoystickConstants.DEFAULT_STICK_MAX).coerceIn(-1f, 1f)
+        return (-raw.toFloat() / CalibrationConstants.DEFAULT_STICK_MAX).coerceIn(-1f, 1f)
     }
 
     fun normalizeTrigger(raw: Int): Float {
-        val range = JoystickConstants.DEFAULT_HAT_MAX - JoystickConstants.DEFAULT_HAT_MIN
-        return ((JoystickConstants.DEFAULT_HAT_MAX - raw).toFloat() / range).coerceIn(0f, 1f)
+        val range = CalibrationConstants.DEFAULT_HAT_MAX - CalibrationConstants.DEFAULT_HAT_MIN
+        return ((CalibrationConstants.DEFAULT_HAT_MAX - raw).toFloat() / range).coerceIn(0f, 1f)
     }
 }

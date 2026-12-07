@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
 data class AxisCalibration(val center: Int, val min: Int, val max: Int, val deadzone: Int)
 
@@ -49,14 +49,14 @@ data class CalibrationData(
         private val DEFAULT_AXIS =
             AxisCalibration(
                 center = 0,
-                min = JoystickConstants.DEFAULT_STICK_MIN,
-                max = JoystickConstants.DEFAULT_STICK_MAX,
-                deadzone = JoystickConstants.MIN_DEADZONE,
+                min = CalibrationConstants.DEFAULT_STICK_MIN,
+                max = CalibrationConstants.DEFAULT_STICK_MAX,
+                deadzone = CalibrationConstants.MIN_DEADZONE,
             )
         private val DEFAULT_TRIGGER =
             TriggerCalibration(
-                min = JoystickConstants.DEFAULT_HAT_MIN,
-                max = JoystickConstants.DEFAULT_HAT_MAX,
+                min = CalibrationConstants.DEFAULT_HAT_MIN,
+                max = CalibrationConstants.DEFAULT_HAT_MAX,
             )
 
         val DEFAULT =

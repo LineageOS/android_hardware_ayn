@@ -3,12 +3,11 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
-object JoystickConstants {
+object CalibrationConstants {
     const val SYSFS_RAW_PATH = "/sys/class/moorechip-joystick/joystick/raw"
     const val SYSFS_CALIBRATION_PATH = "/sys/class/moorechip-joystick/joystick/calibration"
-    const val SYSFS_TRIGGERS_TYPE_PATH = "/sys/class/moorechip-joystick/joystick/triggers_type"
 
     const val EXTRA_MODE = "mode"
 
