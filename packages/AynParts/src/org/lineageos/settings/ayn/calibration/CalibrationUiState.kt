@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
 enum class CalibrationMode(val value: String) {
     Joysticks("joysticks"),
@@ -39,7 +39,7 @@ data class CalibrationUiState(
     val mode: CalibrationMode = CalibrationMode.Joysticks,
     val phase: CalibrationPhase = CalibrationPhase.Intro,
     val readyToAdvance: Boolean = false,
-    val currentSample: JoystickSample? = null,
+    val currentSample: CalibrationSample? = null,
     val calibrationData: CalibrationData? = null,
     val mappedLeftX: Float = 0f,
     val mappedLeftY: Float = 0f,

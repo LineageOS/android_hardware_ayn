@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -22,8 +22,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import org.lineageos.settings.ayn.R
-import org.lineageos.settings.ayn.joystick.components.StickVisualizer
-import org.lineageos.settings.ayn.joystick.components.TriggerBar
+import org.lineageos.settings.ayn.calibration.components.StickVisualizer
+import org.lineageos.settings.ayn.calibration.components.TriggerBar
 
 @Composable
 fun CalibrationPhaseScreen(phase: CalibrationPhase, state: CalibrationUiState, onNext: () -> Unit) {
@@ -91,38 +91,38 @@ fun CalibrationPhaseScreen(phase: CalibrationPhase, state: CalibrationUiState, o
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         StickVisualizer(
-                            x = JoystickMapping.normalizeAxis(sample.leftX),
-                            y = JoystickMapping.normalizeAxis(sample.leftY),
+                            x = CalibrationMapping.normalizeAxis(sample.leftX),
+                            y = CalibrationMapping.normalizeAxis(sample.leftY),
                             label = "L",
                         )
                         StickVisualizer(
-                            x = JoystickMapping.normalizeAxis(sample.rightX),
-                            y = JoystickMapping.normalizeAxis(sample.rightY),
+                            x = CalibrationMapping.normalizeAxis(sample.rightX),
+                            y = CalibrationMapping.normalizeAxis(sample.rightY),
                             label = "R",
                         )
                     }
                 CalibrationPhase.RangeLeft,
                 CalibrationPhase.DeadzoneLeft ->
                     StickVisualizer(
-                        x = JoystickMapping.normalizeAxis(sample.leftX),
-                        y = JoystickMapping.normalizeAxis(sample.leftY),
+                        x = CalibrationMapping.normalizeAxis(sample.leftX),
+                        y = CalibrationMapping.normalizeAxis(sample.leftY),
                         label = "L",
                     )
                 CalibrationPhase.RangeRight,
                 CalibrationPhase.DeadzoneRight ->
                     StickVisualizer(
-                        x = JoystickMapping.normalizeAxis(sample.rightX),
-                        y = JoystickMapping.normalizeAxis(sample.rightY),
+                        x = CalibrationMapping.normalizeAxis(sample.rightX),
+                        y = CalibrationMapping.normalizeAxis(sample.rightY),
                         label = "R",
                     )
                 CalibrationPhase.TriggerLeft ->
                     TriggerBar(
-                        value = JoystickMapping.normalizeTrigger(sample.leftTrigger),
+                        value = CalibrationMapping.normalizeTrigger(sample.leftTrigger),
                         label = "LT",
                     )
                 CalibrationPhase.TriggerRight ->
                     TriggerBar(
-                        value = JoystickMapping.normalizeTrigger(sample.rightTrigger),
+                        value = CalibrationMapping.normalizeTrigger(sample.rightTrigger),
                         label = "RT",
                     )
                 else -> {}

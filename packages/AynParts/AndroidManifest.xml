@@ -72,7 +72,7 @@
 
         <!-- CalibrationActivity -->
         <activity
-            android:name=".joystick.CalibrationActivity"
+            android:name=".calibration.CalibrationActivity"
             android:label="@string/calibration_title"
             android:exported="false"
             android:screenOrientation="sensorLandscape" />

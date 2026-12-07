@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
 import kotlin.math.abs
 import kotlin.math.roundToInt
@@ -44,7 +44,7 @@ class CalibrationEngine {
     private var cRx = 0
     private var cRy = 0
 
-    fun addCenterSample(sample: JoystickSample) {
+    fun addCenterSample(sample: CalibrationSample) {
         centerLx.add(sample.leftX)
         centerLy.add(sample.leftY)
         centerRx.add(sample.rightX)
@@ -67,7 +67,7 @@ class CalibrationEngine {
         cRy = centerRy.takeLast(STABLE_WINDOW).average().roundToInt()
     }
 
-    fun addRangeLeftSample(sample: JoystickSample) {
+    fun addRangeLeftSample(sample: CalibrationSample) {
         minLx = minOf(minLx, sample.leftX)
         maxLx = maxOf(maxLx, sample.leftX)
         minLy = minOf(minLy, sample.leftY)
@@ -76,14 +76,14 @@ class CalibrationEngine {
 
     // All four directions from center must be reached, not just a big total span.
     fun isRangeLeftReady(): Boolean {
-        val threshold = JoystickConstants.RANGE_MIN_DIRECTIONAL
+        val threshold = CalibrationConstants.RANGE_MIN_DIRECTIONAL
         return (cLx - minLx) >= threshold &&
             (maxLx - cLx) >= threshold &&
             (cLy - minLy) >= threshold &&
             (maxLy - cLy) >= threshold
     }
 
-    fun addRangeRightSample(sample: JoystickSample) {
+    fun addRangeRightSample(sample: CalibrationSample) {
         minRx = minOf(minRx, sample.rightX)
         maxRx = maxOf(maxRx, sample.rightX)
         minRy = minOf(minRy, sample.rightY)
@@ -91,14 +91,14 @@ class CalibrationEngine {
     }
 
     fun isRangeRightReady(): Boolean {
-        val threshold = JoystickConstants.RANGE_MIN_DIRECTIONAL
+        val threshold = CalibrationConstants.RANGE_MIN_DIRECTIONAL
         return (cRx - minRx) >= threshold &&
             (maxRx - cRx) >= threshold &&
             (cRy - minRy) >= threshold &&
             (maxRy - cRy) >= threshold
     }
 
-    fun addDeadzoneLeftSample(sample: JoystickSample) {
+    fun addDeadzoneLeftSample(sample: CalibrationSample) {
         val dist = maxOf(abs(sample.leftX - cLx), abs(sample.leftY - cLy))
         val isMoving = dist > MOVEMENT_THRESHOLD
 
@@ -123,7 +123,7 @@ class CalibrationEngine {
             isStable(dzRestLy.takeLast(STABLE_WINDOW))
     }
 
-    fun addDeadzoneRightSample(sample: JoystickSample) {
+    fun addDeadzoneRightSample(sample: CalibrationSample) {
         val dist = maxOf(abs(sample.rightX - cRx), abs(sample.rightY - cRy))
         val isMoving = dist > MOVEMENT_THRESHOLD
 
@@ -146,7 +146,7 @@ class CalibrationEngine {
             isStable(dzRestRy.takeLast(STABLE_WINDOW))
     }
 
-    fun addTriggerLeftSample(sample: JoystickSample) {
+    fun addTriggerLeftSample(sample: CalibrationSample) {
         minLt = minOf(minLt, sample.leftTrigger)
         maxLt = maxOf(maxLt, sample.leftTrigger)
     }
@@ -155,7 +155,7 @@ class CalibrationEngine {
         return (maxLt - minLt) >= TRIGGER_MIN_SPAN
     }
 
-    fun addTriggerRightSample(sample: JoystickSample) {
+    fun addTriggerRightSample(sample: CalibrationSample) {
         minRt = minOf(minRt, sample.rightTrigger)
         maxRt = maxOf(maxRt, sample.rightTrigger)
     }
@@ -214,17 +214,17 @@ class CalibrationEngine {
 
     // Worst deviation from center across all settle events, with a safety margin.
     private fun computeDeadzone(restingSamples: List<Int>, center: Int): Int {
-        if (restingSamples.isEmpty()) return JoystickConstants.MIN_DEADZONE
+        if (restingSamples.isEmpty()) return CalibrationConstants.MIN_DEADZONE
         val maxDeviation = restingSamples.maxOf { abs(it - center) }
-        val dz = (maxDeviation * JoystickConstants.DEADZONE_NOISE_MULTIPLIER).roundToInt()
-        return dz.coerceIn(JoystickConstants.MIN_DEADZONE, JoystickConstants.MAX_DEADZONE)
+        val dz = (maxDeviation * CalibrationConstants.DEADZONE_NOISE_MULTIPLIER).roundToInt()
+        return dz.coerceIn(CalibrationConstants.MIN_DEADZONE, CalibrationConstants.MAX_DEADZONE)
     }
 
     private fun isStable(samples: List<Int>): Boolean {
         if (samples.size < 2) return false
         val mean = samples.average()
         val variance = samples.sumOf { (it - mean) * (it - mean) } / samples.size
-        return variance < JoystickConstants.CENTER_MAX_VARIANCE
+        return variance < CalibrationConstants.CENTER_MAX_VARIANCE
     }
 
     companion object {

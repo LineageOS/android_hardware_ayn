@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
 import android.content.pm.ActivityInfo
 import android.os.Bundle
@@ -25,7 +25,7 @@ class CalibrationActivity : ComponentActivity() {
         requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
 
         viewModel.setMode(
-            CalibrationMode.fromValue(intent.getStringExtra(JoystickConstants.EXTRA_MODE))
+            CalibrationMode.fromValue(intent.getStringExtra(CalibrationConstants.EXTRA_MODE))
         )
 
         setContent {

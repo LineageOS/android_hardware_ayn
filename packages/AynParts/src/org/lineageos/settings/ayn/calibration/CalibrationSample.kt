@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.settings.ayn.joystick
+package org.lineageos.settings.ayn.calibration
 
-data class JoystickSample(
+data class CalibrationSample(
     val leftX: Int,
     val leftY: Int,
     val rightX: Int,
@@ -15,7 +15,7 @@ data class JoystickSample(
 ) {
     companion object {
         /** Parses the raw sysfs node output. Format: keys:lx:ly:rx:ry:hat2y:hat2x */
-        fun fromRawString(raw: String): JoystickSample? {
+        fun fromRawString(raw: String): CalibrationSample? {
             val parts = raw.trim().split(":")
             if (parts.size != 7) return null
             val lx = parts[1].toIntOrNull() ?: return null
@@ -24,7 +24,7 @@ data class JoystickSample(
             val ry = parts[4].toIntOrNull() ?: return null
             val lt = parts[5].toIntOrNull() ?: return null
             val rt = parts[6].toIntOrNull() ?: return null
-            return JoystickSample(lx, ly, rx, ry, lt, rt)
+            return CalibrationSample(lx, ly, rx, ry, lt, rt)
         }
     }
 }
