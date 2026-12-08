@@ -34,6 +34,24 @@
       "parentUuid": "a9c00220_f39d5461",
       "revId": "ff23e200082dd55f91c6691ef0a619756bb309f8",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72bf49be_78606678",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29242
+      },
+      "writtenOn": "2026-12-08T18:19:50Z",
+      "side": 1,
+      "message": "It can be guarded by resource boolean in fw",
+      "parentUuid": "19061982_44c74968",
+      "revId": "ff23e200082dd55f91c6691ef0a619756bb309f8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
