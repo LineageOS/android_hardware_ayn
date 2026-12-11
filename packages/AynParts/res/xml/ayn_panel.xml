@@ -81,9 +81,9 @@
 
         <!-- Gamepad remapping preference -->
         <Preference
-          android:key="gamepad_remapping"
-          android:title="@string/gamepad_remapping_title"
-          android:summary="@string/gamepad_remapping_summary" />
+            android:key="gamepad_remapping"
+            android:title="@string/gamepad_remapping_title"
+            android:summary="@string/gamepad_remapping_summary" />
     </PreferenceCategory>
 
     <!-- Gamepad calibration category -->
