@@ -7,3 +7,5 @@ r_dir_file(charger_rgb, vendor_sysfs_battery_supply)
 
 allow charger_rgb sysfs_leds:dir search;
 rw_dir_file(charger_rgb, vendor_sysfs_ayn_leds)
+
+get_prop(charger_rgb, vendor_sysfs_ayn_leds_prop)
