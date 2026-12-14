@@ -127,5 +127,14 @@
             <intent android:targetPackage="org.lineageos.settings.ayn"
                     android:targetClass="org.lineageos.settings.ayn.lights.RGBLightingSettingsActivity" />
         </Preference>
+
+        <!-- Gamepad offline charging RGB preference  -->
+        <Preference
+            android:key="gamepad_offline_charging_rgb"
+            android:title="@string/gamepad_lights_offline_charging_rgb_title"
+            android:summary="@string/gamepad_lights_offline_charging_rgb_summary" >
+            <intent android:targetPackage="org.lineageos.settings.ayn"
+                    android:targetClass="org.lineageos.settings.ayn.lights.OfflineChargingRGBSettingsActivity" />
+        </Preference>
     </PreferenceCategory>
 </PreferenceScreen>

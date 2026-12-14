@@ -82,5 +82,11 @@
             android:name=".lights.RGBLightingSettingsActivity"
             android:label="@string/gamepad_lights_rgb_lighting_title"
             android:exported="false" />
+
+        <!-- OfflineChargingRGBSettingsActivity -->
+        <activity
+            android:name=".lights.OfflineChargingRGBSettingsActivity"
+            android:label="@string/gamepad_lights_offline_charging_rgb_title"
+            android:exported="false" />
     </application>
 </manifest>

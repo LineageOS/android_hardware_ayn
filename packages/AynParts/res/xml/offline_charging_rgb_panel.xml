@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/gamepad_lights_rgb_lighting_title">
+
+    <!-- Offline charging RGB enable preference -->
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="offline_charging_rgb_enable"
+        android:defaultValue="false"
+        android:title="@string/lights_offline_charging_rgb_enable_summary" />
+
+    <!-- Settings category -->
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="settings_category"
+        android:dependency="offline_charging_rgb_enable">
+
+        <!-- Offline charging RGB brightness preference -->
+        <com.android.settingslib.widget.SliderPreference
+            android:key="offline_charging_rgb_brightness"
+            android:title="@string/lights_offline_charging_rgb_brightness_title"
+            android:defaultValue="127"
+            android:min="1"
+            android:max="255" />
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+</PreferenceScreen>

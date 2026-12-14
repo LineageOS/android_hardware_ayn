@@ -32,6 +32,8 @@
     <string name="gamepad_lights_category_title">Lights</string>
     <string name="gamepad_lights_rgb_lighting_title">RGB lighting</string>
     <string name="gamepad_lights_rgb_lighting_summary">Customize the RGB lighting</string>
+    <string name="gamepad_lights_offline_charging_rgb_title">Offline-charging RGB</string>
+    <string name="gamepad_lights_offline_charging_rgb_summary">Customize the offline-charging RGB</string>
 
     <!-- Gamepad layout entries -->
     <string name="layout_xbox" translatable="false">Xbox</string>
@@ -134,6 +136,10 @@
     <string name="lights_rgb_strip_title">Strip</string>
     <string name="lights_rgb_stick_title">Stick</string>
     <string name="lights_rgb_stick_led_title">Stick LED %d</string>
+
+    <!-- Lights offline charging RGB -->
+    <string name="lights_offline_charging_rgb_enable_summary">Use offline-charging RGB</string>
+    <string name="lights_offline_charging_rgb_brightness_title">Brightness</string>
 
     <!-- Built-in controller -->
     <string name="builtin_controller">Built-in controller</string>
