@@ -11,11 +11,13 @@
     <string name="gamepad_trigger_mode_title">מצב טריגר</string>
     <string name="gamepad_digital_trigger_threshold_title">סף הפעלה לטריגר דיגיטלי</string>
     <string name="gamepad_ignore_mask_title">התעלמות מהקלט</string>
+    <string name="gamepad_display_focus_title">מיקוד תצוגה</string>
     <string name="gamepad_remapping_title">מיפוי מחדש</string>
     <string name="gamepad_remapping_summary">התאמה אישית של פעולות הלחצנים</string>
     <string name="gamepad_calibration_category_title">כיול</string>
     <string name="gamepad_joystick_calibration_title">ג\'ויסטיק</string>
     <string name="gamepad_joystick_calibration_summary">כיול מוטות אנלוגיים</string>
+    <string name="gamepad_trigger_calibration_title">טריגרים</string>
     <string name="gamepad_lights_category_title">תאורה</string>
     <string name="gamepad_lights_rgb_lighting_title">תאורת RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">כוונון תאורת RGB</string>
@@ -42,6 +44,9 @@
     <string name="ignore_mask_triggers">טריגרים</string>
     <string name="ignore_mask_sticks">מוטות</string>
     <string name="ignore_mask_triggers_sticks">מוטות וטריגרים</string>
+    <string name="gamepad_display_focus_free">חופשי</string>
+    <string name="gamepad_display_focus_primary">ראשי</string>
+    <string name="gamepad_display_focus_secondary">משני</string>
     <string name="calibration_title">כיול ג\'ויסטיק</string>
     <string name="calibration_intro_description">אשף זה יכייל את המוטות האנלוגיים שלך. \n\n1. מירכוז - יש להשאיר את שני המוטות רפויים.\n2-‏3. טווח - לסובב כל מוט היגוי במעגלים שלמים\n4-‏5. אזור מת - למשוך ולשחרר כל מוט היגוי מספר פעמים\n\nהשלבים מתקדמים ככל שנאספים מספיק נתונים.</string>
     <string name="calibration_start">התחלה</string>

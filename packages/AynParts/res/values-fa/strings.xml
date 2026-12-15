@@ -17,6 +17,8 @@
     <string name="gamepad_calibration_category_title">کالیبراسیون</string>
     <string name="gamepad_joystick_calibration_title">دسته‌های بازی</string>
     <string name="gamepad_joystick_calibration_summary">کالیبره کردن استیک‌های آنالوگ</string>
+    <string name="gamepad_trigger_calibration_title">محرک‌ها</string>
+    <string name="gamepad_trigger_calibration_summary">کالیبره کردن ماشه‌های آنالوگ</string>
     <string name="gamepad_lights_category_title">چراغ‌ها</string>
     <string name="gamepad_lights_rgb_lighting_title">نورپردازی RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">سفارشی‌سازی نورپردازی RGB</string>
@@ -48,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">ثانویه</string>
     <string name="calibration_title">کالیبراسیون دسته‌بازی</string>
     <string name="calibration_intro_description">این جادوگر، استیک‌های آنالوگ شما را کالیبره می‌کند:\n\n۱. مرکز - هر دو دسته را در حالت آزاد قرار دهید\n۲-۳. محدوده - هر دسته را به صورت دایره‌های کامل بچرخانید\n۴-۵. منطقه بسته - هر دسته را چندین بار بکشید و رها کنید\n\nهر مرحله پس از جمع‌آوری داده‌های کافی پیش می‌رود.</string>
+    <string name="calibration_trigger_title">کالیبراسیون ماشه</string>
+    <string name="calibration_trigger_intro_description">این ابزار راهنما، ماشه‌های آنالوگ شما را کالیبره خواهد کرد: \n\n۱–۲. هر کدام از ماشه‌ها را تا انتها فشار دهید و سپس رها کنید. \n\nبا جمع‌آوری داده‌های کافی، به مرحله بعد خواهید رفت.</string>
     <string name="calibration_start">شروع</string>
     <string name="calibration_cancel">لغو</string>
     <string name="calibration_phase_center_title">مرحله ۱: مرکز</string>
@@ -60,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">استیک سمت چپ را به لبه بکشید و رها کنید. حداقل ۳ بار از جهات مختلف تکرار کنید. وقتی داده‌ها به اندازه کافی جمع‌آوری شد، مرحله بعدی ظاهر می‌شود.</string>
     <string name="calibration_phase_deadzone_right_title">مرحله ۵: ناحیه مرده شوک راست</string>
     <string name="calibration_phase_deadzone_right_desc">استیک راست را به لبه کشیده و رها کنید. حداقل ۳ بار از جهات مختلف تکرار کنید. مرحله بعدی زمانی ظاهر می‌شود که داده‌ها به اندازه کافی جمع‌آوری شده باشد.</string>
+    <string name="calibration_phase_trigger_left_title">مرحله ۱: ماشه چپ</string>
+    <string name="calibration_phase_trigger_left_desc">ماشه سمت چپ را کاملاً فشار دهید و رها کنید.</string>
+    <string name="calibration_phase_trigger_right_title">مرحله ۲: ماشه راست</string>
+    <string name="calibration_phase_trigger_right_desc">ماشه سمت راست را کاملاً فشار دهید و رها کنید.</string>
     <string name="calibration_next">بعدی</string>
     <string name="calibration_accept">پذیرفتن</string>
     <string name="calibration_retry">سعی مجدد</string>

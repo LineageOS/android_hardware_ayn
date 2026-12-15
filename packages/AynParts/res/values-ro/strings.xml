@@ -17,6 +17,8 @@
     <string name="gamepad_calibration_category_title">Calibrare</string>
     <string name="gamepad_joystick_calibration_title">Joystick-uri</string>
     <string name="gamepad_joystick_calibration_summary">Calibrare bețe analoage</string>
+    <string name="gamepad_trigger_calibration_title">Declanșatoare</string>
+    <string name="gamepad_trigger_calibration_summary">Calibrare bețe analoage</string>
     <string name="gamepad_lights_category_title">Lumini</string>
     <string name="gamepad_lights_rgb_lighting_title">Iluminare RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Personalizați iluminarea RGB</string>
@@ -48,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">Secundar</string>
     <string name="calibration_title">Calibrare joystick</string>
     <string name="calibration_intro_description">Acest asistent va calibra bețele analogice:\n\n1. Centru — lăsați ambele bețe relaxate\n2-3. Gamă — rotiți fiecare băț într-un cerc complet\n4-5. Zonă moartă - trageți și eliberați fiecare băț de mai multe ori\n\nFiecare pas avansează odată ce sunt colectate suficiente date.</string>
+    <string name="calibration_trigger_title">Calibrare declanșator</string>
+    <string name="calibration_trigger_intro_description">Acest asistent va calibra declanșatoarele analogice:\n\n1-2. Apăsați complet și eliberați fiecare declanșator\n\nFiecare etapă avansează odată ce sunt colectate suficiente date.</string>
     <string name="calibration_start">Pornire</string>
     <string name="calibration_cancel">Anulare</string>
     <string name="calibration_phase_center_title">Pasul 1: Centru</string>
@@ -60,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">Trageţi bățul din stânga către margine şi eliberaţi-l. Repetaţi de cel puţin 3 ori din direcţii diferite. Următorul va apărea odată ce sunt colectate suficiente date stabile.</string>
     <string name="calibration_phase_deadzone_right_title">Pasul 5: Zonă moartă băț dreapta</string>
     <string name="calibration_phase_deadzone_right_desc">Trageţi bățul din dreapta către margine şi eliberaţi-l. Repetaţi de cel puţin 3 ori din direcţii diferite. Următorul va apărea odată ce sunt colectate suficiente date stabile.</string>
+    <string name="calibration_phase_trigger_left_title">Pasul 1: Declanșator stânga</string>
+    <string name="calibration_phase_trigger_left_desc">Apăsați complet și eliberați declanșatorul din stânga.</string>
+    <string name="calibration_phase_trigger_right_title">Pasul 1: Declanșator dreapta</string>
+    <string name="calibration_phase_trigger_right_desc">Apăsați complet și eliberați declanșatorul din dreapta.</string>
     <string name="calibration_next">Următorul</string>
     <string name="calibration_accept">Acceptați</string>
     <string name="calibration_retry">Reîncercați</string>

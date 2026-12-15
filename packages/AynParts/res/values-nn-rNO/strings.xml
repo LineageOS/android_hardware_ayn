@@ -17,6 +17,7 @@
     <string name="gamepad_calibration_category_title">Kalibrering</string>
     <string name="gamepad_joystick_calibration_title">Tommelspakar</string>
     <string name="gamepad_joystick_calibration_summary">Kalibrer analoge tommelspakar</string>
+    <string name="gamepad_trigger_calibration_title">Avtrekkjarar</string>
     <string name="gamepad_lights_category_title">Lys</string>
     <string name="gamepad_lights_rgb_lighting_title">RGB-lys</string>
     <string name="gamepad_lights_rgb_lighting_summary">Tilpass RGB-lys</string>

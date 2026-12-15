@@ -14,6 +14,8 @@
     <string name="gamepad_calibration_category_title">補正</string>
     <string name="gamepad_joystick_calibration_title">ジョイスティック</string>
     <string name="gamepad_joystick_calibration_summary">アナログスティックを補正</string>
+    <string name="gamepad_trigger_calibration_title">トリガー</string>
+    <string name="gamepad_trigger_calibration_summary">アナログトリガーを調整する</string>
     <string name="gamepad_lights_category_title">ライト</string>
     <string name="gamepad_lights_rgb_lighting_title">RGB 照明</string>
     <string name="gamepad_lights_rgb_lighting_summary">RGB 照明を設定</string>
@@ -40,10 +42,16 @@
     <string name="gamepad_display_focus_primary">プライマリー</string>
     <string name="gamepad_display_focus_secondary">セカンダリー</string>
     <string name="calibration_title">ジョイスティックのキャリブレーション</string>
+    <string name="calibration_trigger_title">トリガーの調整</string>
+    <string name="calibration_trigger_intro_description">このウィザードでアナログトリガーを調整できます。:\n\n1–2. 各トリガーを最後まで押し込み、その後に離してください。\n\n十分にデータが集まると、自動的に次のステップへ進みます。</string>
     <string name="calibration_phase_range_left_title">ステップ2: 左スティック範囲</string>
     <string name="calibration_phase_range_right_title">ステップ3: 右スティック範囲</string>
     <string name="calibration_phase_deadzone_left_title">ステップ4: 左スティックのデッドゾーン</string>
     <string name="calibration_phase_deadzone_right_title">ステップ5: 右スティックのデッドゾーン</string>
+    <string name="calibration_phase_trigger_left_title">ステップ 1: 左トリガー</string>
+    <string name="calibration_phase_trigger_left_desc">左トリガーを完全に押して離してください。</string>
+    <string name="calibration_phase_trigger_right_title">ステップ 2: 右トリガー</string>
+    <string name="calibration_phase_trigger_right_desc">右トリガーを完全に押して離してください。</string>
     <string name="calibration_test_title">キャリブレーションのテスト</string>
     <string name="lights_rgb_lighting_enable_summary">RGB 照明を使用</string>
     <string name="lights_rgb_mode_category_title">モード</string>
