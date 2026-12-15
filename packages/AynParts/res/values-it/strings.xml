@@ -17,6 +17,7 @@
     <string name="gamepad_calibration_category_title">Calibrazione</string>
     <string name="gamepad_joystick_calibration_title">Joystick</string>
     <string name="gamepad_joystick_calibration_summary">Calibra controlli analogici</string>
+    <string name="gamepad_trigger_calibration_title">Grilletti</string>
     <string name="gamepad_lights_category_title">Luci</string>
     <string name="gamepad_lights_rgb_lighting_title">Luci RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Personalizza l\'illuminazione RGB</string>

@@ -17,6 +17,8 @@
     <string name="gamepad_calibration_category_title">Hiệu chuẩn</string>
     <string name="gamepad_joystick_calibration_title">Cần điều khiển</string>
     <string name="gamepad_joystick_calibration_summary">Hiệu chỉnh cần điều khiển analog</string>
+    <string name="gamepad_trigger_calibration_title">Kích hoạt</string>
+    <string name="gamepad_trigger_calibration_summary">Hiệu chỉnh các nút cò analog</string>
     <string name="gamepad_lights_category_title">Đèn</string>
     <string name="gamepad_lights_rgb_lighting_title">Đèn RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Tùy chỉnh đèn RGB</string>
@@ -48,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">Phụ</string>
     <string name="calibration_title">Hiệu chỉnh cần điều khiển</string>
     <string name="calibration_intro_description">Trình hướng dẫn này sẽ hiệu chỉnh cần điều khiển analog của bạn:\n\n1. Trung tâm — để cả hai cần thả lỏng\n\n2–3. Phạm vi — xoay mỗi cần một vòng trọn vẹn\n\n4–5. Vùng chết — kéo và thả mỗi cần vài lần\n\nMỗi bước sẽ được chuyển tiếp khi thu thập đủ dữ liệu.</string>
+    <string name="calibration_trigger_title">Hiệu chỉnh nút cò</string>
+    <string name="calibration_trigger_intro_description">Trình hướng dẫn này sẽ giúp bạn hiệu chỉnh các nút cò analog:\n\n1-2. Nhấn hết cỡ rồi thả từng nút cò ra\n\nMỗi bước sẽ tự động chuyển sang giai đoạn tiếp theo khi đã thu thập đủ dữ liệu.</string>
     <string name="calibration_start">Bắt đầu</string>
     <string name="calibration_cancel">Huỷ</string>
     <string name="calibration_phase_center_title">Bước 1: Trung tâm</string>
@@ -60,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">Kéo cần điều khiển bên trái ra mép rồi thả ra. Lặp lại ít nhất 3 lần từ các hướng khác nhau. Bướcc tiếp theo sẽ xuất hiện khi đã thu thập đủ dữ liệu ổn định.</string>
     <string name="calibration_phase_deadzone_right_title">Bước 5: Vùng chết của cần điều khiển bên phải</string>
     <string name="calibration_phase_deadzone_right_desc">Kéo cần điều khiển bên phải ra mép rồi thả ra. Lặp lại ít nhất 3 lần từ các hướng khác nhau. Bướcc tiếp theo sẽ xuất hiện khi đã thu thập đủ dữ liệu ổn định.</string>
+    <string name="calibration_phase_trigger_left_title">Bước 1: Nút cò bên trái</string>
+    <string name="calibration_phase_trigger_left_desc">Nhấn hết cỡ rồi thả nút cò bên trái ra.</string>
+    <string name="calibration_phase_trigger_right_title">Bước 2: Nút cò bên phải</string>
+    <string name="calibration_phase_trigger_right_desc">Nhấn hết cỡ rồi thả nút cò bên phải ra.</string>
     <string name="calibration_next">Tiếp</string>
     <string name="calibration_accept">Xác nhận</string>
     <string name="calibration_retry">Thử lại</string>

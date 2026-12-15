@@ -17,6 +17,8 @@
     <string name="gamepad_calibration_category_title">توغرىلاش</string>
     <string name="gamepad_joystick_calibration_title">ئويۇن دەستىسى</string>
     <string name="gamepad_joystick_calibration_summary">تەقلىد ئويۇن دەستسىىنى توغرىلايدۇ</string>
+    <string name="gamepad_trigger_calibration_title">قوزغاتقۇچ</string>
+    <string name="gamepad_trigger_calibration_summary">تەقلىد ئويۇن تەپكىسىنى توغرىلايدۇ</string>
     <string name="gamepad_lights_category_title">يورۇق</string>
     <string name="gamepad_lights_rgb_lighting_title">RGB يورۇقلۇقى</string>
     <string name="gamepad_lights_rgb_lighting_summary">ئىختىيارىي RGB يورۇقلۇقى</string>
@@ -48,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">ئىككىنچى</string>
     <string name="calibration_title">ئويۇن دەستىسى توغرىلاش</string>
     <string name="calibration_intro_description">بۇ يېتەكچى تەقلىد ئويۇن دەستىسىنى توغرىلايدۇ:\n\n1.مەركەز — ئىككى ئويۇن دەستىسىنى قويۇپ بېرىشنى ساقلاپ قالىدۇ\n2–3.دائىرە — ھەر بىرئويۇن دەستىسىنى 360 گىرادۇس ئايلاندۇرىدۇ\n4–5.ئۆلۈك دائىرە — ھەر بىر ئويۇن دەستىسىنى بىر قانچە قېتىم تارتىپ ۋە قويۇپ بېرىدۇ\n\nيېتەرلىك سانلىق مەلۇمات توپلىغاندىن كېيىن، ھەر بىر باسقۇچ كېيىنكى قەدەمگە ئىلگىرىلەيدۇ.</string>
+    <string name="calibration_trigger_title">تەپكە توغرىلاش</string>
+    <string name="calibration_trigger_intro_description">بۇ يېتەكچى تەقلىد ئويۇن تەپكىسىنى توغرىلايدۇ:\n\n1–2.ھەر بىر ئويۇن تەپكىسىنى قويۇپ بېرىپ\n\nيېتەرلىك سانلىق مەلۇماتنى يىغقاندىن كېيىن، ئۆزلۈكىدىن كېيىنكى قەدەمگە ئىلگىرىلەيدۇ.</string>
     <string name="calibration_start">باشلا</string>
     <string name="calibration_cancel">ۋاز كەچ</string>
     <string name="calibration_phase_center_title">1-قەدەم: ئوتتۇرا</string>
@@ -60,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">سول ئويۇن دەستىسى گىرۋەككە ئىتتىرىلىپ قويۇپ بېرىلىدۇ. ئوخشاش بولمىغان يۆنىلىشتىن كەم دېگەندە 3 قېتىم تەكرارلىنىدۇ. يېتەرلىك مۇقىم سانلىق مەلۇمات يىغىلغاندا ئاندىن كېيىنكى قەدەم كۆرۈنىدۇ.</string>
     <string name="calibration_phase_deadzone_right_title">5-قەدەم: ئوڭ ئويۇن دەستىسى ئۆلۈك رايونى</string>
     <string name="calibration_phase_deadzone_right_desc">ئوڭ ئويۇن دەستىسى گىرۋەككە ئىتتىرىلىپ قويۇپ بېرىلىدۇ. ئوخشاش بولمىغان يۆنىلىشتىن كەم دېگەندە 3 قېتىم تەكرارلىنىدۇ. يېتەرلىك مۇقىم سانلىق مەلۇمات يىغىلغاندا ئاندىن كېيىنكى قەدەم كۆرۈنىدۇ.</string>
+    <string name="calibration_phase_trigger_left_title">1-قەدەم: سول تەپكە</string>
+    <string name="calibration_phase_trigger_left_desc">سول تەپكىنى تولۇق بېسىپ ئاندىن قويۇپ بېرىلىدۇ.</string>
+    <string name="calibration_phase_trigger_right_title">2-قەدەم: ئوڭ تەپكە</string>
+    <string name="calibration_phase_trigger_right_desc">ئوڭ تەپكىنى تولۇق بېسىپ ئاندىن قويۇپ بېرىلىدۇ.</string>
     <string name="calibration_next">كېيىنكى</string>
     <string name="calibration_accept">قوشۇل</string>
     <string name="calibration_retry">قايتا سىنا</string>

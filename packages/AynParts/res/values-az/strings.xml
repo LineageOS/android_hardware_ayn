@@ -17,6 +17,7 @@
     <string name="gamepad_calibration_category_title">Kalibrləmə</string>
     <string name="gamepad_joystick_calibration_title">Coystiklər</string>
     <string name="gamepad_joystick_calibration_summary">Analoq çubuqları kalibrlə</string>
+    <string name="gamepad_trigger_calibration_title">Tətiklər</string>
     <string name="gamepad_lights_category_title">İşıqlar</string>
     <string name="gamepad_lights_rgb_lighting_title">RGB işıqlandırma</string>
     <string name="gamepad_lights_rgb_lighting_summary">RGB işıqlandırmanı özəlləşdir</string>
