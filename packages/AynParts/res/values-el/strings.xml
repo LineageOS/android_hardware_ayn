@@ -16,6 +16,7 @@
     <string name="gamepad_calibration_category_title">Βαθμονόμηση</string>
     <string name="gamepad_joystick_calibration_title">Μοχλοί</string>
     <string name="gamepad_joystick_calibration_summary">Βαθμονόμηση αναλογικών μοχλών</string>
+    <string name="gamepad_trigger_calibration_title">Σκανδάλες</string>
     <string name="gamepad_lights_category_title">Φώτα</string>
     <string name="gamepad_lights_rgb_lighting_title">Φώτα RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Προσαρμόστε τον φωτισμό RGB</string>

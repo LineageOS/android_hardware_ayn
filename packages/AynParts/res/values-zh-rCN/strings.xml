@@ -17,6 +17,8 @@
     <string name="gamepad_calibration_category_title">校准</string>
     <string name="gamepad_joystick_calibration_title">摇杆</string>
     <string name="gamepad_joystick_calibration_summary">校准模拟摇杆</string>
+    <string name="gamepad_trigger_calibration_title">扳机</string>
+    <string name="gamepad_trigger_calibration_summary">校准模拟扳机</string>
     <string name="gamepad_lights_category_title">灯光</string>
     <string name="gamepad_lights_rgb_lighting_title">RGB 灯光</string>
     <string name="gamepad_lights_rgb_lighting_summary">自定义 RGB 灯光</string>
@@ -48,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">次要</string>
     <string name="calibration_title">摇杆校准</string>
     <string name="calibration_intro_description">此向导将校准您的模拟摇杆：\n\n1. 中心 — 保持两个摇杆放松\n2–3. 拨动 — 将每个摇杆旋转 360 度\n4–5. 死区 — 拉动并释放每个摇杆数次\n\n收集到足够的数据后，每个步骤都会向下一步推进。</string>
+    <string name="calibration_trigger_title">扳机校准</string>
+    <string name="calibration_trigger_intro_description">这个向导会校准模拟扳机：\n\n1-2. 完全按下并释放每个扳机\n\n收集到足够数据后，会自动进入下一步。</string>
     <string name="calibration_start">开始</string>
     <string name="calibration_cancel">取消</string>
     <string name="calibration_phase_center_title">第 1 步：中心</string>
@@ -60,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">将左侧摇杆拉到边缘并松开。从不同方向重复至少 3 次。收集到足够的稳定数据后，下一步按钮将会出现。</string>
     <string name="calibration_phase_deadzone_right_title">第五步：右杆禁区</string>
     <string name="calibration_phase_deadzone_right_desc">将右侧的杆拉到边缘并松开。从不同方向重复至少 3 次。收集到足够的稳定数据后，下一步按钮将会出现。</string>
+    <string name="calibration_phase_trigger_left_title">第一步：左扳机</string>
+    <string name="calibration_phase_trigger_left_desc">完全按下并释放左扳机</string>
+    <string name="calibration_phase_trigger_right_title">第二步：右扳机</string>
+    <string name="calibration_phase_trigger_right_desc">完全按下并释放右扳机</string>
     <string name="calibration_next">下一步</string>
     <string name="calibration_accept">接受</string>
     <string name="calibration_retry">重试</string>

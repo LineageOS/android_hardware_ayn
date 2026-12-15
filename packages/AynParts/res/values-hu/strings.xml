@@ -17,6 +17,7 @@
     <string name="gamepad_calibration_category_title">Kalibrálás</string>
     <string name="gamepad_joystick_calibration_title">Joystickok</string>
     <string name="gamepad_joystick_calibration_summary">Analóg joystickok kalibrálása</string>
+    <string name="gamepad_trigger_calibration_title">Kapcsolók</string>
     <string name="gamepad_lights_category_title">Fények</string>
     <string name="gamepad_lights_rgb_lighting_title">RGB-fények</string>
     <string name="gamepad_lights_rgb_lighting_summary">Testreszabhatja az RGB-fényeket</string>

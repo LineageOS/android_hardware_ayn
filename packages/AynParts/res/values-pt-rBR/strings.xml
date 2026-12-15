@@ -16,6 +16,7 @@
     <string name="gamepad_calibration_category_title">Calibração</string>
     <string name="gamepad_joystick_calibration_title">Analógicos</string>
     <string name="gamepad_joystick_calibration_summary">Calibrar controles analógicos</string>
+    <string name="gamepad_trigger_calibration_title">Gatilhos</string>
     <string name="gamepad_lights_category_title">Luzes</string>
     <string name="gamepad_lights_rgb_lighting_title">Iluminação RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Personalize a iluminação RGB</string>
