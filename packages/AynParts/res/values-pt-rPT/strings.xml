@@ -17,6 +17,8 @@
     <string name="gamepad_calibration_category_title">Calibração</string>
     <string name="gamepad_joystick_calibration_title">Analógicos</string>
     <string name="gamepad_joystick_calibration_summary">Calibrar os manípulos analógicos</string>
+    <string name="gamepad_trigger_calibration_title">Gatilhos</string>
+    <string name="gamepad_trigger_calibration_summary">Calibrar gatilhos analógicos</string>
     <string name="gamepad_lights_category_title">Luzes</string>
     <string name="gamepad_lights_rgb_lighting_title">Iluminação RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Personalizar a iluminação RGB</string>
@@ -48,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">Secundário</string>
     <string name="calibration_title">Calibração do manípulo</string>
     <string name="calibration_intro_description">Este assistente irá calibrar os seus analógicos:\n\n1. Centro — deixe ambos os manípulos relaxados\n2–3. Alcance — rode cada manípulo em círculos completos\n4–5. Zona morta — puxe e largue cada manípulo várias vezes\n\nCada passo avança quando forem recolhidos dados suficientes.</string>
+    <string name="calibration_trigger_title">Calibração dos gatilhos</string>
+    <string name="calibration_trigger_intro_description">Este assistente irá calibrar os seus gatilhos analógicos:\n\n1–2. Pressione completamente e solte cada gatilho\n\nCada passo irá avançar automaticamente assim que dados suficientes sejam recolhidos.</string>
     <string name="calibration_start">Iniciar</string>
     <string name="calibration_cancel">Cancelar</string>
     <string name="calibration_phase_center_title">Passo 1: Centro</string>
@@ -60,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">Puxe o manípulo esquerdo até uma extremidade e largue-o. Repita pelo menos 3 vezes a partir de diferentes direções. O passo seguinte aparecerá quando dados suficientemente estáveis forem recolhidos.</string>
     <string name="calibration_phase_deadzone_right_title">Passo 5: Zona morta do manípulo direito</string>
     <string name="calibration_phase_deadzone_right_desc">Puxe o manípulo direito até uma extremidade e largue-o. Repita pelo menos 3 vezes a partir de diferentes direções. O passo seguinte aparecerá quando dados suficientemente estáveis forem recolhidos.</string>
+    <string name="calibration_phase_trigger_left_title">Passo 1: Gatilho esquerdo</string>
+    <string name="calibration_phase_trigger_left_desc">Pressione completamente e solte o gatilho esquerdo.</string>
+    <string name="calibration_phase_trigger_right_title">Passo 2: Gatilho direito</string>
+    <string name="calibration_phase_trigger_right_desc">Pressione completamente e solte o gatilho direito.</string>
     <string name="calibration_next">Seguinte</string>
     <string name="calibration_accept">Aceitar</string>
     <string name="calibration_retry">Tentar novamente</string>

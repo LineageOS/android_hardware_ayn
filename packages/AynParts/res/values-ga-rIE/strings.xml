@@ -17,6 +17,8 @@
     <string name="gamepad_calibration_category_title">Calabrú</string>
     <string name="gamepad_joystick_calibration_title">Luamháin stiúrtha</string>
     <string name="gamepad_joystick_calibration_summary">Calabraigh bataí analógacha</string>
+    <string name="gamepad_trigger_calibration_title">Spreagthóirí</string>
+    <string name="gamepad_trigger_calibration_summary">Calabraigh truiceairí analógacha</string>
     <string name="gamepad_lights_category_title">Soilse</string>
     <string name="gamepad_lights_rgb_lighting_title">Soilsiú RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Saincheap an soilsiú RGB</string>
@@ -48,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">Tánaisteach</string>
     <string name="calibration_title">Calabrú luamhán stiúrtha</string>
     <string name="calibration_intro_description">Déanfaidh an draoi seo do mhaide analógacha a chalabrú:\n\n1. Lár — fág an dá mhaide scíthe\n2–3. Raon — rothlaigh gach maide i gciorcail iomlána\n4–5. Crios marbh — tarraing agus scaoil gach maide arís agus arís eile\n\nTéann gach céim ar aghaidh nuair a bheidh dóthain sonraí bailithe.</string>
+    <string name="calibration_trigger_title">Calabrú an truiceair</string>
+    <string name="calibration_trigger_intro_description">Déanfaidh an draoi seo do thriogair analógacha a chalabrú:\n\n1–2. Brúigh gach triogaire go hiomlán agus scaoil é\n\nTéitear ar aghaidh go dtí an chéad chéim eile nuair a bhíonn dóthain sonraí bailithe.</string>
     <string name="calibration_start">Tosaigh</string>
     <string name="calibration_cancel">Cealaigh</string>
     <string name="calibration_phase_center_title">Céim 1: Lár</string>
@@ -60,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">Tarraing an bata clé go dtí an imeall agus scaoil saor é. Déan arís é seo trí huaire ar a laghad ó threonna difriúla. Feicfear an chéad cheann eile nuair a bheidh dóthain sonraí socraithe bailithe.</string>
     <string name="calibration_phase_deadzone_right_title">Céim 5: Crios marbh an luamháin dheis</string>
     <string name="calibration_phase_deadzone_right_desc">Tarraing an bata deas go dtí an imeall agus scaoil saor é. Déan arís é seo trí huaire ar a laghad ó threonna difriúla. Feicfear an chéad cheann eile nuair a bheidh dóthain sonraí socraithe bailithe.</string>
+    <string name="calibration_phase_trigger_left_title">Céim 1: Truicear clé</string>
+    <string name="calibration_phase_trigger_left_desc">Brúigh an truicear clé go hiomlán agus scaoil é.</string>
+    <string name="calibration_phase_trigger_right_title">Céim 2: Truicear deas</string>
+    <string name="calibration_phase_trigger_right_desc">Brúigh an truicear deas go hiomlán agus scaoil é.</string>
     <string name="calibration_next">Ar Aghaidh</string>
     <string name="calibration_accept">Glac leis</string>
     <string name="calibration_retry">Déan iarracht eile</string>

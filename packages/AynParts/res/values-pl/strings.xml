@@ -17,6 +17,8 @@
     <string name="gamepad_calibration_category_title">Kalibracja</string>
     <string name="gamepad_joystick_calibration_title">Dżojstiki</string>
     <string name="gamepad_joystick_calibration_summary">Kalibruj drążki analogowe</string>
+    <string name="gamepad_trigger_calibration_title">Wyzwalacze</string>
+    <string name="gamepad_trigger_calibration_summary">Kalibracja przycisków analogowych</string>
     <string name="gamepad_lights_category_title">Podświetlenie</string>
     <string name="gamepad_lights_rgb_lighting_title">Podświetlanie RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Dostosuj podświetlanie RGB</string>
@@ -48,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">Dodatkowy</string>
     <string name="calibration_title">Kalibracja joysticka</string>
     <string name="calibration_intro_description">Ten kreator przeprowadzi kalibrację drążków analogowych:\n\n1. Wycentrowanie — pozostaw oba drążki w pozycji spoczynkowej\n2–3. Zakres ruchu — obróć każdy drążek o pełne koło\n4–5. Strefa martwa — pociągnij i zwolnij każdy drążek kilka razy\n\nKażdy krok zostanie wykonany po zebraniu wystarczającej ilości danych.</string>
+    <string name="calibration_trigger_title">Kalibracja przycisków</string>
+    <string name="calibration_trigger_intro_description">Ten kreator przeprowadzi kalibrację analogowych przycisków:\n\n1–2. Naciśnij do końca i zwolnij każdy z przycisków\n\nKażdy krok przechodzi do następnego po zebraniu wystarczającej ilości danych.</string>
     <string name="calibration_start">Rozpocznij</string>
     <string name="calibration_cancel">Anuluj</string>
     <string name="calibration_phase_center_title">Krok 1: Centrowanie</string>
@@ -60,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">Przesuń lewy drążek do końca i zwolnij go. Powtórz tę czynność co najmniej 3 razy, poruszając drążkiem w różnych kierunkach. Kolejny krok pojawi się, gdy zgromadzona zostanie wystarczająca ilość danych.</string>
     <string name="calibration_phase_deadzone_right_title">Krok 5: Strefa martwa prawego drążka</string>
     <string name="calibration_phase_deadzone_right_desc">Przesuń prawy drążek do końca i zwolnij go. Powtórz tę czynność co najmniej 3 razy, poruszając drążkiem w różnych kierunkach. Kolejny krok pojawi się, gdy zgromadzona zostanie wystarczająca ilość danych.</string>
+    <string name="calibration_phase_trigger_left_title">Krok 1: Przycisk lewy</string>
+    <string name="calibration_phase_trigger_left_desc">Wciśnij do końca lewy przycisk, a następnie go puść.</string>
+    <string name="calibration_phase_trigger_right_title">Krok 2: Przycisk prawy</string>
+    <string name="calibration_phase_trigger_right_desc">Wciśnij do końca prawy przycisk, a następnie go puść.</string>
     <string name="calibration_next">Dalej</string>
     <string name="calibration_accept">Zatwierdź</string>
     <string name="calibration_retry">Ponów</string>

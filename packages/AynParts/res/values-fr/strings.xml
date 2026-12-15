@@ -16,6 +16,7 @@
     <string name="gamepad_calibration_category_title">Calibrage</string>
     <string name="gamepad_joystick_calibration_title">Joystick</string>
     <string name="gamepad_joystick_calibration_summary">Calibrer les sticks analogiques</string>
+    <string name="gamepad_trigger_calibration_title">Déclencheurs</string>
     <string name="gamepad_lights_category_title">Éclairages</string>
     <string name="gamepad_lights_rgb_lighting_title">Éclairage RVB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Personnaliser l\'éclairage RVB</string>

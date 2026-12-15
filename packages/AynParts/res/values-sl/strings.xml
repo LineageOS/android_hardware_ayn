@@ -17,6 +17,8 @@
     <string name="gamepad_calibration_category_title">Umerjanje</string>
     <string name="gamepad_joystick_calibration_title">Palice</string>
     <string name="gamepad_joystick_calibration_summary">Umerite analogne palice</string>
+    <string name="gamepad_trigger_calibration_title">Sprožilci</string>
+    <string name="gamepad_trigger_calibration_summary">Umerite analogne sprožilce</string>
     <string name="gamepad_lights_category_title">Lučke</string>
     <string name="gamepad_lights_rgb_lighting_title">RGB osvetlitev</string>
     <string name="gamepad_lights_rgb_lighting_summary">Prilagodite RGB osvetlitev</string>
@@ -48,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">Sekundarni</string>
     <string name="calibration_title">Umerjanje palic</string>
     <string name="calibration_intro_description">Ta čarovnik bo umeril vaše analogne palice:\n\n1. Sredina — pustite obe palici sproščeni\n2–3. Obseg — zasučite vsako palico v polnem krogu\n4–5. Mrtva točka — potegnite in spustite vsako palico nekajkrat.\n\nVsak korak napreduje, dokler ni zbranih dovolj podatkov.</string>
+    <string name="calibration_trigger_title">Umerjanje sprožilca</string>
+    <string name="calibration_trigger_intro_description">Ta čarovnik bo umeril vaše analogne sprožilce:\n\n1–2. Popolnoma pritisnite in spustite vsak sprožilec\n\nVsak korak napreduje, dokler ni zbranih dovolj podatkov.</string>
     <string name="calibration_start">Začni</string>
     <string name="calibration_cancel">Prekliči</string>
     <string name="calibration_phase_center_title">Korak 1: Sredina</string>
@@ -60,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">Potegnite levo palico do roba in jo spustite. Ponovite vsaj tri krat iz različnih smeri. Naprej se bo pojavil, ko bi zbranih dovolj podatkov.</string>
     <string name="calibration_phase_deadzone_right_title">Korak 4: Mrtva točka desne palice</string>
     <string name="calibration_phase_deadzone_right_desc">Potegnite desno palico do roba in jo spustite. Ponovite vsaj tri krat iz različnih smeri. Naprej se bo pojavil, ko bi zbranih dovolj podatkov.</string>
+    <string name="calibration_phase_trigger_left_title">1. korak: Levi sprožilec</string>
+    <string name="calibration_phase_trigger_left_desc">Popolnoma pritisnite in spustite levi sprožilec</string>
+    <string name="calibration_phase_trigger_right_title">1. korak: Desni sprožilec</string>
+    <string name="calibration_phase_trigger_right_desc">Popolnoma pritisnite in spustite desni sprožilec</string>
     <string name="calibration_next">Naprej</string>
     <string name="calibration_accept">Sprejmi</string>
     <string name="calibration_retry">Poskusi znova</string>
