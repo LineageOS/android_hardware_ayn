@@ -5,8 +5,6 @@
 
 PRODUCT_PACKAGES += \
     AynFrameworksResCommon \
-    AynSettingsResCommon \
-    AynSystemUIResCommon \
     AynWifiResCommon
 
 PRODUCT_SOONG_NAMESPACES += \
