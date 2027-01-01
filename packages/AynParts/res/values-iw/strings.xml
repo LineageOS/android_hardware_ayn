@@ -18,6 +18,7 @@
     <string name="gamepad_joystick_calibration_title">ג\'ויסטיק</string>
     <string name="gamepad_joystick_calibration_summary">כיול מוטות אנלוגיים</string>
     <string name="gamepad_trigger_calibration_title">טריגרים</string>
+    <string name="gamepad_trigger_calibration_summary">כיול הדקים אנלוגיים </string>
     <string name="gamepad_lights_category_title">תאורה</string>
     <string name="gamepad_lights_rgb_lighting_title">תאורת RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">כוונון תאורת RGB</string>
@@ -49,6 +50,8 @@
     <string name="gamepad_display_focus_secondary">משני</string>
     <string name="calibration_title">כיול ג\'ויסטיק</string>
     <string name="calibration_intro_description">אשף זה יכייל את המוטות האנלוגיים שלך. \n\n1. מירכוז - יש להשאיר את שני המוטות רפויים.\n2-‏3. טווח - לסובב כל מוט היגוי במעגלים שלמים\n4-‏5. אזור מת - למשוך ולשחרר כל מוט היגוי מספר פעמים\n\nהשלבים מתקדמים ככל שנאספים מספיק נתונים.</string>
+    <string name="calibration_trigger_title">כיול הדק</string>
+    <string name="calibration_trigger_intro_description">האשף הזה יכייל את ההדקים האנלוגיים שלך:\n\n1-2. יש ללחוץ עד הסוף על כל הדק ולשחרר אותו\n\nכל שלב יתקדם לאחר שייאספו מספיק נתונים.</string>
     <string name="calibration_start">התחלה</string>
     <string name="calibration_cancel">ביטול</string>
     <string name="calibration_phase_center_title">שלב 1: מירכוז</string>
@@ -61,6 +64,10 @@
     <string name="calibration_phase_deadzone_left_desc">יש למשוך את המוט השמאלי עד לקצה ולשחרר. נדרש לחזור על הפעולה לפחות 3 פעמים מכיוונים שונים. לאחר איסוף מספיק נתוני ייצוב, יופיע לחצן הבא.</string>
     <string name="calibration_phase_deadzone_right_title">צעד 5: אזור מת במוט הימני</string>
     <string name="calibration_phase_deadzone_right_desc">יש למשוך את המוט הימני עד לקצה ולשחרר. נדרש לחזור על הפעולה לפחות 3 פעמים מכיוונים שונים. לאחר איסוף מספיק נתוני ייצוב, יופיע לחצן הבא.</string>
+    <string name="calibration_phase_trigger_left_title">שלב 1: הדק שמאלי</string>
+    <string name="calibration_phase_trigger_left_desc">יש ללחוץ עד הסוף על ההדק השמאלי ולשחרר אותו.</string>
+    <string name="calibration_phase_trigger_right_title">שלב 2: הדק ימני</string>
+    <string name="calibration_phase_trigger_right_desc">יש ללחוץ עד הסוף על ההדק הימני ולשחרר אותו.</string>
     <string name="calibration_next">הבא</string>
     <string name="calibration_accept">הסכמה</string>
     <string name="calibration_retry">ניסיון חוזר</string>

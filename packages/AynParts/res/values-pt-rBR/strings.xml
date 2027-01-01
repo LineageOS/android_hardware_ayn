@@ -17,6 +17,7 @@
     <string name="gamepad_joystick_calibration_title">Analógicos</string>
     <string name="gamepad_joystick_calibration_summary">Calibrar controles analógicos</string>
     <string name="gamepad_trigger_calibration_title">Gatilhos</string>
+    <string name="gamepad_trigger_calibration_summary">Calibrar gatilhos analógicos</string>
     <string name="gamepad_lights_category_title">Luzes</string>
     <string name="gamepad_lights_rgb_lighting_title">Iluminação RGB</string>
     <string name="gamepad_lights_rgb_lighting_summary">Personalize a iluminação RGB</string>
@@ -45,6 +46,8 @@
     <string name="ignore_mask_triggers_sticks">Gatilhos e analógicos</string>
     <string name="calibration_title">Calibração dos analógicos</string>
     <string name="calibration_intro_description">Este assistente irá calibrar seus analógicos:\n\n1. Centro — deixe ambos relaxados\n2-3. Alcance — gire cada analógico em círculos completos\n4–5. Zona morta — puxe e solte cada analógico várias vezes\n\nCada passo avança assim que dados suficientes são coletados.</string>
+    <string name="calibration_trigger_title">Calibração dos gatilhos</string>
+    <string name="calibration_trigger_intro_description">Este assistente irá calibrar seus gatilhos analógicos:\n\n1–2. Pressione e solte completamente cada gatilho\n\nA etapa é finalizada ao coletar dados suficientes.</string>
     <string name="calibration_start">Iniciar</string>
     <string name="calibration_cancel">Cancelar</string>
     <string name="calibration_phase_center_title">1ª etapa: Centro</string>
@@ -57,6 +60,10 @@
     <string name="calibration_phase_deadzone_left_desc">Puxe o analógico esquerdo para a borda e solte-o. Repita pelo menos 3 vezes de diferentes direções. Você poderá continuar assim que dados de parada suficientes forem coletados.</string>
     <string name="calibration_phase_deadzone_right_title">5ª etapa: Zona morta do analógico direito</string>
     <string name="calibration_phase_deadzone_right_desc">Puxe o analógico direito para a borda e solte-o. Repita pelo menos 3 vezes de diferentes direções. Você poderá continuar assim que dados de parada suficientes forem coletados.</string>
+    <string name="calibration_phase_trigger_left_title">1ª etapa: Gatilho esquerdo</string>
+    <string name="calibration_phase_trigger_left_desc">Pressione totalmente e solte o gatilho esquerdo.</string>
+    <string name="calibration_phase_trigger_right_title">2ª etapa: Gatilho direito</string>
+    <string name="calibration_phase_trigger_right_desc">Pressione totalmente e solte o gatilho direito.</string>
     <string name="calibration_next">Avançar</string>
     <string name="calibration_accept">Aceitar</string>
     <string name="calibration_retry">Repetir</string>
